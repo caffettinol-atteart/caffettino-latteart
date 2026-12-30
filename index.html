@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Private 1-on-1 Latte-Art-Kurse in Heidelberg. Lerne Herz, Tulpe, Rosetta und mehr an deiner eigenen Espressomaschine.">
+  <meta name="theme-color" content="#17120f">
+  <title>Caffettino — Latteart Academy Heidelberg</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Caffettino Startseite">
+      <span class="brand-mark">C</span>
+      <span class="brand-text">CAFFETTINO<small>LATTEART ACADEMY · HEIDELBERG</small></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Hauptnavigation">
+      <a href="#courses" data-i18n="navCourses">Kurse</a>
+      <a href="#about" data-i18n="navAbout">Über mich</a>
+      <a href="#contact" data-i18n="navContact">Kontakt</a>
+    </nav>
+    <div class="header-actions">
+      <button class="lang-switch" id="langToggle" type="button" aria-label="Switch language">EN</button>
+      <a class="button button-small" href="#contact" data-i18n="navCta">Kurs anfragen</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menü öffnen" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow" data-i18n="heroEyebrow">PRIVATE LATTE-ART-KURSE · HEIDELBERG</p>
+        <h1 data-i18n="heroTitle">Die Kunst der Latte Art.<br><em>Bei dir zu Hause.</em></h1>
+        <p class="hero-copy" data-i18n="heroCopy">Entdecke, wie aus Espresso und perfekt texturierter Milch kleine Kunstwerke werden – direkt an deiner eigenen Maschine.</p>
+        <div class="hero-actions">
+          <a class="button" href="#courses" data-i18n="heroButton">Kurse entdecken</a>
+          <a class="text-link" href="#about" data-i18n="heroLink">Caffettino kennenlernen <span>↗</span></a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span><span data-i18n="heroNote">1-on-1 Coaching · Individuell · Persönlich</span></div>
+      </div>
+      <div class="hero-stamp"><span>LATTE ART</span><strong>✳</strong><span>MADE PERSONAL</span></div>
+    </section>
+
+    <section class="intro section-wrap">
+      <p class="eyebrow" data-i18n="introEyebrow">MEHR ALS NUR EIN HERZ IN DEINEM KAFFEE</p>
+      <h2 data-i18n="introTitle">Guter Kaffee. Gute Technik.<br><em>Dein eigener Stil.</em></h2>
+      <p class="intro-copy" data-i18n="introCopy">Im persönlichen Training lernst du Schritt für Schritt, Milch richtig zu texturieren, sicher zu gießen und deine Lieblingsmotive selbst zu gestalten. Wir arbeiten mit deiner Maschine und deinem Setup.</p>
+    </section>
+
+    <section class="courses section-wrap" id="courses">
+      <div class="section-heading">
+        <div><p class="eyebrow" data-i18n="coursesEyebrow">FIND YOUR FLOW</p><h2 data-i18n="coursesTitle">Dein Kurs. <em>Dein Tempo.</em></h2></div>
+        <p data-i18n="coursesSub">Zwei private Trainings – individuell auf deine Erfahrung und deine Ziele abgestimmt.</p>
+      </div>
+      <div class="course-grid">
+        <article class="course-card">
+          <div class="course-photo beginner-photo"><span class="photo-label">01 / BEGINNER</span></div>
+          <div class="course-body">
+            <p class="eyebrow" data-i18n="beginnerLevel">FÜR EINSTEIGER</p>
+            <h3 data-i18n="beginnerTitle">Beginner Course</h3>
+            <p data-i18n="beginnerCopy">Die Grundlagen für deinen Start: Milch texturieren, den richtigen Gießwinkel finden und deine ersten Latte-Art-Motive sicher umsetzen.</p>
+            <ul>
+              <li data-i18n="beginnerItem1">Espresso- und Setup-Check</li>
+              <li data-i18n="beginnerItem2">Milchtextur und Gießtechnik</li>
+              <li data-i18n="beginnerItem3">Erste Motive: Herz und einfache Formen</li>
+            </ul>
+            <div class="course-bottom"><span data-i18n="priceOnRequest">Preis auf Anfrage</span><a href="#contact" class="arrow-link" data-i18n="askCourse">Kurs anfragen ↗</a></div>
+          </div>
+        </article>
+        <article class="course-card">
+          <div class="course-photo advanced-photo"><span class="photo-label">02 / ADVANCED</span></div>
+          <div class="course-body">
+            <p class="eyebrow" data-i18n="advancedLevel">FÜR FORTGESCHRITTENE</p>
+            <h3 data-i18n="advancedTitle">Advanced Course</h3>
+            <p data-i18n="advancedCopy">Verfeinere deine Kontrolle und entwickle komplexere Muster mit präziser Milchtextur, Timing und Gießbewegung.</p>
+            <ul>
+              <li data-i18n="advancedItem1">Feinschliff bei Milch und Crema</li>
+              <li data-i18n="advancedItem2">Tulpe, Rosetta und Kombinationen</li>
+              <li data-i18n="advancedItem3">Persönliches Feedback und Übungsplan</li>
+            </ul>
+            <div class="course-bottom"><span data-i18n="priceOnRequest">Preis auf Anfrage</span><a href="#contact" class="arrow-link" data-i18n="askCourse">Kurs anfragen ↗</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="feature-band">
+      <div class="feature-image"></div>
+      <div class="feature-content">
+        <p class="eyebrow" data-i18n="featureEyebrow">DEIN SETUP. DEIN LERNERFOLG.</p>
+        <h2 data-i18n="featureTitle">Lerne dort, wo<br><em>dein Kaffee entsteht.</em></h2>
+        <p data-i18n="featureCopy">Das Coaching findet bei dir zu Hause an deiner eigenen Espressomaschine statt. So lernst du mit genau dem Equipment, das du auch im Alltag verwendest – inklusive Setup-Check.</p>
+        <a class="text-link light-link" href="#contact" data-i18n="featureLink">Dein Training anfragen <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="motifs section-wrap">
+      <p class="eyebrow" data-i18n="motifsEyebrow">FROM FIRST POUR TO FLOW</p>
+      <h2 data-i18n="motifsTitle">Herz. Tulpe. Rosetta.<br><em>Und vieles mehr.</em></h2>
+      <div class="motif-grid">
+        <div class="motif-item"><div class="motif-icon">♡</div><span data-i18n="motifHeart">Herz / Heart</span></div>
+        <div class="motif-item"><div class="motif-icon">❀</div><span data-i18n="motifTulip">Tulpe / Tulip</span></div>
+        <div class="motif-item"><div class="motif-icon">〰</div><span data-i18n="motifRosetta">Rosetta</span></div>
+      </div>
+    </section>
+
+    <section class="about section-wrap" id="about">
+      <div class="about-image"></div>
+      <div class="about-copy">
+        <p class="eyebrow" data-i18n="aboutEyebrow">THE PERSON BEHIND THE POUR</p>
+        <h2 data-i18n="aboutTitle">Persönlich lernen.<br><em>Mit Leidenschaft für Kaffee.</em></h2>
+        <p data-i18n="aboutCopy">Caffettino steht für individuelles 1-on-1 Latte-Art-Coaching in Heidelberg. Im Mittelpunkt stehst du, deine Maschine und das, was du lernen möchtest. Gemeinsam schauen wir uns dein Setup an und arbeiten an Technik, Gefühl und sauberen Motiven.</p>
+        <p class="about-signature">Caffettino <span>— Latteart Academy Heidelberg</span></p>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-inner">
+        <p class="eyebrow" data-i18n="contactEyebrow">LET'S POUR SOMETHING BEAUTIFUL</p>
+        <h2 data-i18n="contactTitle">Bereit für deine<br><em>Latte-Art-Reise?</em></h2>
+        <p data-i18n="contactCopy">Schreib mir, ob du mit Latte Art startest oder deine Technik weiterentwickeln möchtest. Wir finden gemeinsam den passenden Kurs.</p>
+        <a class="button button-light" href="mailto:armando_salja@hotmail.com?subject=Latte%20Art%20Kursanfrage" data-i18n="contactButton">Kurs per E-Mail anfragen</a>
+        <div class="contact-details">
+          <a href="mailto:armando_salja@hotmail.com">armando_salja@hotmail.com</a>
+          <a href="https://www.instagram.com/caffettinooooo/" target="_blank" rel="noopener">@caffettinooooo on Instagram ↗</a>
+          <span>Heidelberg · Germany</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">C</span><span class="brand-text">CAFFETTINO<small>LATTEART ACADEMY · HEIDELBERG</small></span></a>
+    <p>© <span id="year"></span> Caffettino. <span data-i18n="footerRights">Mit Liebe zum Kaffee.</span></p>
+    <div class="footer-links"><a href="mailto:armando_salja@hotmail.com" data-i18n="footerContact">Kontakt</a><a href="#home" data-i18n="backTop">Nach oben ↑</a></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
